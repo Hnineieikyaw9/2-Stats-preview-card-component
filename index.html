@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lexend+Deca:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Frontend Mentor | Stats preview card component</title>
+
+    <style type="text/tailwindcss">
+      @theme {
+        --color-Navy950: hsl(233, 47%, 7%);
+        --color-Blue950: hsl(244, 37%, 16%);
+        --color-Purple500: hsl(277, 64%, 61%);
+        --color-White100: hsl(0, 0%, 100%);
+        --color-White75: hsla(0, 0%, 100%, 0.75);
+        --color-White6: hsla(0, 0%, 100%, 0.6);
+      }
+
+      * {
+        font-family: "Inter", sans-serif;
+        font-optical-sizing: auto;
+        font-style: normal;
+      }
+      /* * {
+        font-family: "Lexend Deca", sans-serif;
+        font-optical-sizing: auto;
+        font-style: normal;
+      } */
+    </style>
+  </head>
+  <body>
+    <div class="bg-Navy950 min-h-screen grid place-items-center px-6 py-10 text-White6">
+      <div
+        class="max-w-3xl w-full m-auto bg-Blue950 rounded-lg grid grid-cols-1 md:grid-cols-2 overflow-hidden"
+      >
+        <div class="p-8 md:p-12  flex flex-col justify-between gap-8">
+          <h1 class="text-White100 font-normal text-2xl">
+            Get <strong class="text-Purple500"> insights </strong>that help your
+            business grow.
+          </h1>
+          <p class="text-White75 text-sm font-normal leading-5">
+            Discover the benefits of data analytics and make better decisions
+            regarding revenue, customer experience, and overall efficiency.
+          </p>
+          <div class="grid grid-cols-3 gap-10 text-White font-bold text-s">
+            <h3 class="">10k+</h3>
+            <h3 class="">314</h3>
+            <h3 class="">12M+</h3>
+          </div>
+          <div class="grid grid-cols-3 gap-5 text-White font-extralight text-xs uppercase -mt-7">
+            <p class="">companies</p>
+            <p class="">templates</p>
+            <p class="">queries</p>
+          </div>
+        </div>
+        <div class="bg-Purple500 overflow-hidden">
+          <img
+            src="images/image-header-desktop.jpg"
+            alt="img"
+            class="w-full h-full object-cover mix-blend-multiply opacity-80 hidden md:block"
+          />
+          <img
+            src="images/image-header-mobile.jpg"
+            alt="img"
+            class="w-full h-full object-cover mix-blend-multiply opacity-80 md:hidden"
+          />
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
